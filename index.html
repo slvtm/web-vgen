@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tools AI Edu VGEN Pro - Solusi Video Pembelajaran Instan untuk Guru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Meta Pixel / GA Placeholder -->
+    <script>
+        // Masukkan ID Pixel/GA di sini jika ada
+        // !function(f,b,e,v,n,t,s)...
+    </script>
+
+<style>
+        body { font-family: 'Inter', sans-serif; background: #000000; min-height: 100vh; }
+        
+        .bg-wa-chat { background: #000000; background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 20.5V18H0v-2h20v-2.5L25 17l-5 3.5zm0-10V8H0V6h20V3.5L25 7l-5 3.5zm0 20v-2.5H0v-2h20v-2.5l5 3.5-5 3.5z' fill='%23ffffff' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E"); }
+        
+        .animate-pulse-slow {
+            animation: pulse-shadow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-shadow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); transform: scale(1); }
+            50% { box-shadow: 0 0 0 15px rgba(16, 185, 129, 0); transform: scale(1.02); }
+        }
+        
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .text-gradient {
+            background: linear-gradient(to right, #6366f1, #a855f7, #ec4899);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        /* Tambahan animasi masuk yang halus */
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 50;
+            display: none;
+        }
+        @media (max-width: 768px) {
+            .sticky-cta { display: block; }
+        }
+    </style>
+</head>
+<body class="bg-black text-white antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="bg-black/90 backdrop-blur-md sticky top-0 z-50 border-b border-white/10">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="font-bold text-xl md:text-2xl text-indigo-500">Edu-VGen <span class="text-pink-500">Pro</span></div>
+            <a href="#pricing" class="hidden md:block bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-2 rounded-full font-bold transition-all">Miliki Sekarang Juga</a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (ATTENTION) -->
+    <section class="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-32 bg-gradient-to-br from-black via-gray-900 to-gray-800">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wider text-white uppercase bg-white/10 rounded-full">Solusi Cerdas Guru Abad 21</span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Capek Begadang Bikin Video Materi? <span class="bg-gradient-to-r from-indigo-500 via-purple-500 to-emerald-500 text-gradient">Ubah Naskah Jadi Video Pembelajaran</span> <span class="underline decoration-yellow-400">Dalam Sekejap!</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed">
+                    Hentikan proses editing yang rumit. Biarkan AI Edu-VGen Pro bekerja 24 jam sebagai asisten ahli Anda: Menulis naskah, mengisi suara, hingga rendering video kelas dunia secara otomatis.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#pricing" class="bg-yellow-400 hover:bg-yellow-500 text-black text-xl font-extrabold px-10 py-4 rounded-2xl shadow-xl transform transition hover:scale-105 text-center">
+                        Miliki Sekarang Juga
+                    </a>
+                </div>
+                <div class="mt-12 flex items-center justify-center gap-4 text-gray-400 text-sm">
+                    <span class="flex items-center">✅ Tanpa Skill Editing</span>
+                    <span class="flex items-center">✅ Tanpa Rekam Suara</span>
+                    <span class="flex items-center">✅ Kualitas UHD</span>
+                </div>
+            </div>
+
+            <!-- PRODUCT SHOWCASE (3 FITUR GAMBAR) -->
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+                <div class="overflow-hidden rounded-2xl shadow-xl border border-white/50 transform hover:-translate-y-2 transition duration-300">
+                    <img src="https://cdn.phototourl.com/free/2026-05-23-d00e9114-cf9e-401a-ab9c-399fbf60bb3e.png" alt="Interface Edu-VGen Pro yang User-Friendly" class="w-full h-48 object-cover" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/800x600/e2e8f0/475569?text=UI+Dashboard'">
+                    <div class="bg-white p-4 text-left border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800">Dashboard Intuitif</h4>
+                        <p class="text-sm text-slate-500">Tampilan mudah dipahami pemula</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-xl border border-white/50 transform hover:-translate-y-2 transition duration-300 md:-translate-y-4">
+                    <img src="https://cdn.phototourl.com/free/2026-05-23-ed46dd90-755a-4d46-995d-946f9648fdb3.png" alt="Fitur AI Voiceover Indonesia" class="w-full h-48 object-cover" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/800x600/e2e8f0/475569?text=AI+Voiceover'">
+                    <div class="bg-white p-4 text-left border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800">Voiceover Natural</h4>
+                        <p class="text-sm text-slate-500">Aksen lokal Indonesia yang ramah</p>
+                    </div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-xl border border-white/50 transform hover:-translate-y-2 transition duration-300">
+                    <img src="https://cdn.phototourl.com/free/2026-05-23-6d2f1288-6bfe-4162-83f6-1ef230c5f6fc.png" alt="Kualitas Render UHD Edu-VGen Pro" class="w-full h-48 object-cover" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/800x600/e2e8f0/475569?text=UHD+Render'">
+                    <div class="bg-white p-4 text-left border-t border-slate-100">
+                        <h4 class="font-bold text-slate-800">Render 4K/UHD</h4>
+                        <p class="text-sm text-slate-500">Kualitas video jernih di proyektor</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative shapes -->
+        <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+            <svg class="absolute top-0 left-0" width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="200" cy="200" r="200" fill="white"/></svg>
+        </div>
+    </section>
+
+    <!-- PAIN SECTION (INTEREST) -->
+   <section class="py-20 bg-slate-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-slate-800 italic">"Habis waktu berjam-jam cari gambar di internet, rekam suara berkali-kali karena salah terus..."</h2>
+                
+                <div class="space-y-8">
+                    <div class="flex gap-6 items-start p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="bg-red-500 text-white p-3 rounded-xl shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Proses Memakan Waktu</h3>
+                            <p class="text-slate-600">Editing rumit yang menyita akhir pekan Anda. Harusnya waktu bisa dipakai kumpul keluarga, malah habis di depan laptop yang lemot.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="bg-red-500 text-white p-3 rounded-xl shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Biaya Langganan Mahal</h3>
+                            <p class="text-slate-600">Harus bayar aplikasi editor video mahal setiap bulan hanya untuk fitur dasar. Gaji guru harusnya bisa ditabung untuk keperluan lain.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-start p-6 bg-white rounded-2xl border border-slate-200 shadow-sm">
+                        <div class="bg-red-500 text-white p-3 rounded-xl shrink-0">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2 text-slate-800">Hasil Membosankan</h3>
+                            <p class="text-slate-600">Visual kaku membuat siswa cepat bosan dan susah paham. Materi sebagus apapun jadi sia-sia kalau penyampaiannya tidak menarik.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center">
+                    <p class="text-2xl font-semibold text-slate-700">Bayangkan jika Anda punya asisten yang bisa mengerjakan semua itu dalam hitungan detik...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTION SECTION (DESIRE) -->
+    <section class="py-20 bg-slate-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold mb-4 text-slate-800">Memperkenalkan <span class="text-indigo-600">Edu-VGen Pro</span></h2>
+            <p class="text-xl text-slate-600 mb-16 max-w-2xl mx-auto">Tools AI Yang bikin Kamu lebih Cepat dalam Membuat Video Pembelajaran Tanpa Harus Jago Edit!</p>
+
+            <div class="grid md:grid-cols-3 gap-8 text-left mb-20">
+                <div class="bg-white p-8 rounded-3xl shadow-lg card-hover border-b-4 border-blue-500 hover:shadow-xl transition-all">
+                    <div class="text-4xl mb-4">✍️</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Cukup Ketik Materi</h3>
+                    <p class="text-slate-600">Ketik atau tempel naskah materi pelajaran Anda. AI akan memahami konteksnya secara mendalam.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg card-hover border-b-4 border-purple-500 hover:shadow-xl transition-all">
+                    <div class="text-4xl mb-4">🔍</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Visual Otomatis</h3>
+                    <p class="text-slate-600">AI akan mencari aset visual, gambar, dan footage yang relevan secara otomatis sesuai isi materi.</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-lg card-hover border-b-4 border-pink-500 hover:shadow-xl transition-all">
+                    <div class="text-4xl mb-4">🎬</div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Siap Tayang</h3>
+                    <p class="text-slate-600">Dalam sekejap, video profesional lengkap dengan suara narator natural siap Anda bagikan ke siswa.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 max-w-[90rem]">
+               <div class="text-center mb-16">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.1] mb-6 tracking-tight text-slate-900">
+                        Bayangin Bisa Buat<br> 
+                        <span class="bg-gradient-to-r from-indigo-600 via-purple-600 to-emerald-500 text-gradient">Video Keren</span> Dengan Cepat Kayak Gini : 
+                    </h1>                
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                    <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300">
+                        <div class="relative w-full pb-[75%] rounded-2xl overflow-hidden bg-slate-900">
+                            <iframe class="absolute top-0 left-0 w-full h-full" 
+                                    src="https://www.youtube.com/embed/U6h-FRhgiqI?si=V69km3WR6w-0Cnma" 
+                                    title="Hasil video 3D" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="text-center text-base font-semibold text-slate-600 mt-4">Hasil video 3D</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300">
+                        <div class="relative w-full pb-[75%] rounded-2xl overflow-hidden bg-slate-900">
+                            <iframe class="absolute top-0 left-0 w-full h-full" 
+                                    src="https://www.youtube.com/embed/F979Pxjp6Vk?si=kYynbaSGhxVnZYz1" 
+                                    title="Hasil Video Cartoon" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="text-center text-base font-semibold text-slate-600 mt-4">Hasil Video Cartoon</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300">
+                        <div class="relative w-full pb-[75%] rounded-2xl overflow-hidden bg-slate-900">
+                            <iframe class="absolute top-0 left-0 w-full h-full" 
+                                    src="https://www.youtube.com/embed/9dllyPsz4xQ?si=CtWlcdPNyZOvHLJ3" 
+                                    title="Hasil Video Photo" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="text-center text-base font-semibold text-slate-600 mt-4">Hasil Video Photo</p>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-3xl shadow-md border border-slate-100 hover:shadow-xl transition-all duration-300">
+                        <div class="relative w-full pb-[75%] rounded-2xl overflow-hidden bg-slate-900">
+                            <iframe class="absolute top-0 left-0 w-full h-full" 
+                                    src="https://www.youtube.com/embed/vb4-xZh3cjk?si=S21lyHtJTDho0NUk" 
+                                    title="Hasil Video Asli" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <p class="text-center text-base font-semibold text-slate-600 mt-4">Hasil Video Asli</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+    <!-- FEATURES & PRICING SECTION (DESIRE & CONVICTION) -->
+    <section class="py-20 bg-gradient-to-br from-black via-gray-900 to-gray-800 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <!-- FEATURES -->
+            <div class="flex flex-wrap items-center -mx-4 mb-20">
+                <div class="w-full lg:w-1/2 px-4 mb-12 lg:mb-0">
+                    <img src="https://cdn.phototourl.com/free/2026-05-24-05ea9d8b-0dbc-47b9-8dc4-a30690068d8a.png" alt="Dashboard AI Edu VGen Pro" fetchpriority="high" decoding="sync" class="w-full max-w-md animate-float drop-shadow-[0_30px_40px_rgba(0,0,0,0.4)] rounded-2xl border border-white/20">                    
+                </div>
+                <div class="w-full lg:w-1/2 px-4">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-8 text-white">Fitur Canggih yang Dirancang <span class="text-indigo-500">Khusus Untuk Guru</span></h2>
+                    
+                    <div class="space-y-8">
+                        <div>
+                            <h4 class="text-xl font-bold flex items-center gap-2 mb-2 text-white">
+                                <span class="w-8 h-8 bg-indigo-500/20 text-indigo-500 rounded-full flex items-center justify-center text-sm">1</span>
+                                Pedagogi & Akurasi Ilmiah
+                            </h4>
+                            <p class="text-gray-400 ml-10">AI kami dilatih menyusun naskah interaktif, akurat secara ilmiah, dan bebas miskonsepsi sesuai jenjang pendidikan (SD, SMP, hingga SMA).</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xl font-bold flex items-center gap-2 mb-2 text-white">
+                                <span class="w-8 h-8 bg-indigo-500/20 text-indigo-500 rounded-full flex items-center justify-center text-sm">2</span>
+                                Smart Auto-Sync
+                            </h4>
+                            <p class="text-gray-400 ml-10">Gambar dan suara narator (Natural AI) tersinkron otomatis. Tak ada lagi suara yang tertinggal atau tidak pas dengan visual yang muncul.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xl font-bold flex items-center gap-2 mb-2 text-white">
+                                <span class="w-8 h-8 bg-indigo-500/20 text-indigo-500 rounded-full flex items-center justify-center text-sm">3</span>
+                                Dynamic Subtitles
+                            </h4>
+                            <p class="text-gray-400 ml-10">Gaya subtitle ala kreator profesional (Alex Hormozi style) yang terbukti meningkatkan retensi memori siswa secara psikologis.</p>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xl font-bold flex items-center gap-2 mb-2 text-white">
+                                <span class="w-8 h-8 bg-indigo-500/20 text-indigo-500 rounded-full flex items-center justify-center text-sm">4</span>
+                                Render UHD Bebas Pecah
+                            </h4>
+                            <p class="text-gray-400 ml-10">Ekspor ke resolusi 1080p/4K tajam dalam format Landscape (untuk Kelas/YouTube) atau Portrait (untuk Reels/TikTok/Shorts).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PRICING -->
+            <div id="pricing" class="max-w-xl mx-auto text-center">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-6 text-white">Investasi Terbaik Untuk Karir Guru Anda</h2>
+                <p class="text-gray-400 mb-12">Jangan biarkan waktu Anda habis untuk hal teknis. Fokuslah pada apa yang Anda cintai: Mendidik.</p>
+                
+                <div class="bg-white text-slate-800 rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden border border-slate-200">
+                    <div class="absolute top-0 right-0 bg-yellow-400 text-black px-6 py-2 font-bold rounded-bl-3xl">
+                        PROMO TERBATAS
+                    </div>
+                    
+                    <h3 class="text-2xl font-bold mb-2 text-slate-800">Full Access Edu-VGen Pro</h3>
+                    <p class="text-slate-500 mb-8">Lisensi Lifetime & Update Gratis</p>
+                    
+                    <div class="mb-8">
+                        <span class="text-slate-400 line-through text-2xl">Rp 249.000</span>
+                        <div class="text-5xl md:text-6xl font-black text-indigo-600 mt-2">Rp 79.000</div>
+                    </div>
+
+                    <ul class="text-left space-y-4 mb-10">
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                            Akses Semua Fitur AI Video
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                            Voiceover AI Bahasa Indonesia Natural
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                            Library Aset Pendidikan Premium
+                        </li>
+                        <li class="flex items-center gap-3 text-slate-700">
+                            <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg>
+                            Tanpa Biaya Langganan Bulanan
+                        </li>
+                    </ul>
+
+                    <a href="https://wa.me/yournumber" class="block bg-indigo-600 hover:bg-indigo-700 text-white text-xl font-bold py-5 rounded-2xl shadow-lg transition-all transform hover:-translate-y-1">
+                        Miliki Sekarang Juga
+                    </a>
+                    
+                    <p class="mt-6 text-sm text-slate-400">⚠️ Harga promo bisa berakhir sewaktu-waktu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF & WHATSAPP MOCKUP -->
+        <section class="pt-6 pb-12 bg-slate-100">
+            <div class="container mx-auto px-4 max-w-6xl">
+<h2 class="text-3xl md:text-5xl font-extrabold text-center mb-10 max-w-4xl mx-auto text-black">Ribuan Pendidik Telah Berhasil Merevolusi Cara Mengajar Mereka</h2>                
+                <div class="grid lg:grid-cols-2 gap-10 items-center">
+                    <!-- WhatsApp Chat Mockups -->
+                    <div class="space-y-5 relative">
+                        <!-- BG accent -->
+                        <div class="absolute -inset-4 bg-emerald-50 rounded-[3rem] -z-10 transform -rotate-3"></div>
+                        
+                        <!-- WA Mockup 1 -->
+                        <div class="max-w-md mx-auto bg-white shadow-2xl rounded-3xl overflow-hidden border border-slate-200">
+                            <!-- WA Header -->
+                            <div class="bg-[#075e54] p-3 flex items-center gap-3 text-white">
+                                <img src="https://i.postimg.cc/HkKhqFnC/Gemini-Generated-Image-hq3uiwhq3uiwhq3u.png" class="w-10 h-10 rounded-full object-cover border-2 border-white/30" alt="Avatar Bu Anisa" loading="lazy" decoding="async">
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm leading-tight">Bu Anisa (Guru Biologi)</p>
+                                    <p class="text-xs opacity-80 mt-0.5 font-medium">online</p>
+                                </div>
+                                <svg class="w-5 h-5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <!-- WA Body -->
+                            <div class="bg-wa-chat p-4 space-y-3 h-[260px] overflow-y-auto">
+                                <div class="flex justify-start">
+                                    <div class="bg-white p-2.5 rounded-2xl rounded-tl-sm shadow-sm max-w-[85%] relative">
+                                        <p class="text-[14px] leading-snug text-slate-800">Mas, makasih banyak ya! Akhirnya saya bisa bikin video materi tentang sistem saraf cuma 10 menit. Siswa saya pada suka bgt! 🙏✨</p>
+                                        <p class="text-[10px] text-slate-400 text-right mt-1">14.20</p>
+                                    </div>
+                                </div>
+                                <div class="flex justify-end">
+                                    <div class="bg-[#dcf8c6] p-2.5 rounded-2xl rounded-tr-sm shadow-sm max-w-[85%] relative">
+                                        <p class="text-[14px] leading-snug text-slate-800">Alhamdulillah Bu! Ikut senang kalau membantu. Gak perlu begadang lagi ya Bu? 😊</p>
+                                        <div class="flex justify-end items-center gap-1 mt-1">
+                                            <p class="text-[10px] text-slate-500">14.22</p>
+                                            <span class="text-blue-500">
+                                                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M18 7l-1.41-1.41-6.34 6.34 1.41 1.41L18 7zm4.24-1.41L11.66 16.17l-4.17-4.17-1.41 1.41 5.58 5.58 12-12-1.42-1.41zM2.81 12l1.41-1.41 5.58 5.59-1.41 1.41L2.81 12z"/></svg>
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- WA Mockup 2 -->
+                        <div class="max-w-md mx-auto bg-white shadow-2xl rounded-3xl overflow-hidden border border-slate-200 transform translate-x-4">
+                            <div class="bg-[#075e54] p-3 flex items-center gap-3 text-white">
+                                <div class="w-10 h-10 rounded-full bg-orange-400 flex items-center justify-center font-bold text-white text-base border-2 border-white/30">PD</div>
+                                <div class="flex-1">
+                                    <p class="font-bold text-sm leading-tight">Pak Danang (Dosen Teknik)</p>
+                                    <p class="text-xs opacity-80 mt-0.5 font-medium">online</p>
+                                </div>
+                            </div>
+                            <div class="bg-wa-chat p-4 space-y-3 h-[140px] overflow-y-auto">
+                                <div class="flex justify-start">
+                                    <div class="bg-white p-2.5 rounded-2xl rounded-tl-sm shadow-sm max-w-[90%] relative">
+                                        <p class="text-[14px] leading-snug text-slate-800">Edu-VGen mantap bgt. Fitur Dynamic Subtitle-nya beneran bantu mahasiswa saya lebih fokus nyimak materi kuliah. Berasa punya tim produksi sendiri! 🔥</p>
+                                        <p class="text-[10px] text-slate-400 text-right mt-1">09.15</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Text Testimonials -->
+                    <div class="space-y-5">
+                        <div class="bg-white p-5 rounded-3xl shadow-lg border border-slate-100 flex gap-5 hover:shadow-xl transition">
+                            <img src="https://cdn.phototourl.com/free/2026-05-24-dff02ab0-3b57-4420-88d9-cfc6c03e7e63.png" alt="Testi Siti" loading="lazy" decoding="async" class="w-12 h-12 rounded-full object-cover shadow-md shrink-0">
+                            <div>
+                                <div class="flex text-yellow-400 mb-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                </div>
+                                <p class="text-slate-700 italic text-sm mb-2">"Awalnya ragu, ternyata segampang itu. Cukup masukkan rangkuman, klik-klik, video langsung jadi. Sangat hemat waktu untuk buat materi daring!"</p>
+                                <p class="font-bold text-slate-900 text-sm">Siti Rahmawati</p>
+                                <p class="text-xs text-slate-500">Guru SD Negeri</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-5 rounded-3xl shadow-lg border border-slate-100 flex gap-5 hover:shadow-xl transition">
+                            <img src="https://cdn.phototourl.com/free/2026-05-24-8f101e5c-9799-4a41-a586-371b2c9002bb.png" alt="Testi Budi" loading="lazy" decoding="async" class="w-12 h-12 rounded-full object-cover shadow-md shrink-0">
+                            <div>
+                                <div class="flex text-yellow-400 mb-1">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                </div>
+                                <p class="text-slate-700 italic text-sm mb-2">"Investasi terbaik tahun ini. Tidak ada lagi biaya bulanan, sekali bayar bisa pakai selamanya untuk bikin konten YouTube edukasi saya."</p>
+                                <p class="font-bold text-slate-900 text-sm">Budi Santoso</p>
+                                <p class="text-xs text-slate-500">Edu-Kreator YouTube</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+   <!-- FAQ -->
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-4 max-w-3xl">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-12 text-black">Tanya Jawab (FAQ)</h2>
+                <div class="space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden transition-all duration-300">
+                        <button class="faq-button w-full text-left p-6 bg-white hover:bg-slate-50 flex justify-between items-center focus:outline-none">
+                            <span class="font-bold text-lg text-black">Apakah ini aplikasi sekali bayar?</span>
+                            <svg class="faq-icon w-5 h-5 text-black transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0 bg-white border-t border-slate-100 text-slate-800 leading-relaxed">
+                            Ya! Untuk periode promo ini, Anda cukup membayar satu kali dan bisa menggunakan Edu-VGen Pro selamanya tanpa perlu biaya langganan bulanan atau tahunan lagi.
+                        </div>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden transition-all duration-300">
+                        <button class="faq-button w-full text-left p-6 bg-white hover:bg-slate-50 flex justify-between items-center focus:outline-none">
+                            <span class="font-bold text-lg text-black">Apakah butuh spesifikasi PC/Laptop tinggi?</span>
+                            <svg class="faq-icon w-5 h-5 text-black transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0 bg-white border-t border-slate-100 text-slate-800 leading-relaxed">
+                            Sama sekali tidak. Edu-VGen Pro berbasis Cloud-SaaS, artinya semua proses rendering berat dilakukan di server super komputer kami. Anda hanya butuh browser biasa dan koneksi internet.
+                        </div>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden transition-all duration-300">
+                        <button class="faq-button w-full text-left p-6 bg-white hover:bg-slate-50 flex justify-between items-center focus:outline-none">
+                            <span class="font-bold text-lg text-black">Apakah suara AI terdengar kaku seperti robot?</span>
+                            <svg class="faq-icon w-5 h-5 text-black transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0 bg-white border-t border-slate-100 text-slate-800 leading-relaxed">
+                            Tidak. Kami menggunakan mesin Neural Voiceover generasi terbaru yang sangat natural, lengkap dengan intonasi, ekspresi, dan jeda napas yang persis seperti manusia asli berbicara bahasa Indonesia.
+                        </div>
+                    </div>
+                    <!-- FAQ Item 4 -->
+                    <div class="faq-item border border-slate-200 rounded-2xl overflow-hidden transition-all duration-300">
+                        <button class="faq-button w-full text-left p-6 bg-white hover:bg-slate-50 flex justify-between items-center focus:outline-none">
+                            <span class="font-bold text-lg text-black">Bisa render video format HP (Vertikal)?</span>
+                            <svg class="faq-icon w-5 h-5 text-black transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="faq-answer hidden p-6 pt-0 bg-white border-t border-slate-100 text-slate-800 leading-relaxed">
+                            Tentu! Anda bisa memilih rasio video 16:9 (Landscape) untuk proyektor/YouTube, atau rasio 9:16 (Portrait) untuk konten edukasi di TikTok, Reels, maupun YouTube Shorts.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- FOOTER / ACTION -->
+    <footer class="py-12 bg-black/90 border-t border-white/10 text-center">
+        <div class="container mx-auto px-4">
+            <div class="font-bold text-xl md:text-2xl text-indigo-500">Edu-VGen <span class="text-pink-500">Pro</span></div>
+            <p class="text-gray-500 mb-8">Solusi Masa Depan Pendidikan Indonesia.</p>
+            <div class="text-xs text-gray-600">
+                &copy; 2023 Tools AI Edu VGEN Pro. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY CTA MOBILE -->
+    <div class="sticky-cta p-4 bg-black border-t border-white/10 shadow-[0_-4px_10px_rgba(0,0,0,0.5)]">
+        <a href="#pricing" class="block w-full bg-indigo-600 text-white text-center font-bold py-4 rounded-xl shadow-lg">
+            Miliki Sekarang Juga - Rp 79rb
+        </a>
+    </div>
+
+    <!-- Simple Scroll Script -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+         // FAQ Accordion Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const button = item.querySelector('.faq-button');
+                const answer = item.querySelector('.faq-answer');
+                const icon = item.querySelector('.faq-icon');
+                
+                button.addEventListener('click', () => {
+                    const isExpanded = !answer.classList.contains('hidden');
+                    
+                    // Close all other FAQs first
+                    faqItems.forEach(otherItem => {
+                        otherItem.querySelector('.faq-answer').classList.add('hidden');
+                        otherItem.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+                        otherItem.classList.remove('border-indigo-300', 'shadow-md');
+                    });
+                    
+                    // Toggle current FAQ
+                    if (!isExpanded) {
+                        answer.classList.remove('hidden');
+                        icon.style.transform = 'rotate(180deg)';
+                        item.classList.add('border-indigo-300', 'shadow-md');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
